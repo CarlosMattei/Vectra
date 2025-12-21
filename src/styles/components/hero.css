@@ -1,0 +1,94 @@
+.Hero {
+	height: 100vh;
+    background-image: url("../../assets/desktop_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    padding-left: 4rem;
+}
+
+
+.title h1 {
+    font-size: var(--font-size-md);
+    font-weight: 800;
+    color: white;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+}
+
+.title p {
+    font-size: var(--font-size-xs);
+    color: white;
+}
+
+.title h1 span {
+    color: #00ff59;
+    font-size: var(--font-size-lg);
+}
+
+.buttonContainer {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.3rem;
+}
+.button {
+    padding: 15px 17px;
+    border-radius: 100px;
+    font-size: var(--font-size-xs);
+    border: none;
+    cursor: pointer;
+}
+
+.button.primary {
+    background-color: #00ff59;
+    color: #145f05;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+.button.primary:hover {
+    background-color: #145f05;
+    color: #00ff59;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+.button.secondary:hover {
+    background-color: #ffffff;
+    color: #145f05;
+    font-weight: 600;
+    transition: all 0.3s ease-in-out;
+}
+
+.button.secondary {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #ffffff;
+    transition: all 0.3s ease-in-out;
+}
+
+
+@media (max-width: 768px) {
+    .Hero {
+        background-image: url("../../assets/tablet_banner.jpg");
+        justify-content: start;
+        padding-top: 84px;
+        padding-left: 1rem;
+    }
+}
+
+@media (max-width: 425px) {
+    .Hero {
+        background-image: url("../../assets/mobile_banner.jpg");
+        align-items: center;
+        text-align: center;
+        padding-top: 92px;
+        padding-inline: 0;
+    }
+    .title h1 span {
+        font-size: var(--font-size-xl);
+    }
+}

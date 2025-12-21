@@ -1,0 +1,152 @@
+<header>
+    <div class="logoContainer">
+        <img src="../src/assets/logo.png" alt="Logo" />
+    </div>
+    <ul>
+        <li>
+            <a href="#">Planos</a>
+        </li>
+        <li>
+            <a href="#">Sobre Nós</a>
+        </li>
+        <li>
+            <a href="#">Portfólio</a>
+        </li>
+        <li>
+            <a href="#">Contato</a>
+        </li>
+    </ul>
+    <div class="buttonContainer">
+        <button type="button">Começar Agora</button>
+        <button class="hamburguer" type="button">
+            <img src="../src/assets/menu.svg" alt="Hamburguer" />
+        </button>
+    </div>
+
+    <div id="fullscreen-menu" class="fullscreen-menu">
+        <button class="close-button" type="button" aria-label="Fechar menu">
+            <svg
+                width="32"
+                height="32"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+            >
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+        <nav>
+            <ul>
+                <li>
+                    <a href="#">Planos</a>
+                </li>
+                <li>
+                    <a href="#">Sobre Nós</a>
+                </li>
+                <li>
+                    <a href="#">Portfólio</a>
+                </li>
+                <li>
+                    <a href="#">Contato</a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+
+    <div id="demo-alert" class="demo-alert-overlay">
+        <div class="demo-alert-modal">
+            <div class="demo-alert-icon">
+                <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                >
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                </svg>
+            </div>
+            <h3>Site de Demonstração</h3>
+            <p>
+                Este é apenas um site de demonstração desenvolvido para
+                portfólio. Para ver sobre o criador, entre em: <br />
+                <a
+                    href="https://www.linkedin.com/in/carlos-henrique-b46826340/"
+                    target="_blank">Carlos Mattei</a
+                >
+            </p>
+            <button class="demo-alert-close">Entendido</button>
+        </div>
+    </div>
+
+    <script>
+        const hamburger = document.querySelector(".hamburguer");
+        const menu = document.getElementById("fullscreen-menu");
+        const closeBtn = document.querySelector(".close-button");
+
+        // Demo Alert Logic
+        const demoAlert = document.getElementById("demo-alert");
+        const closeAlertBtn = demoAlert?.querySelector(".demo-alert-close");
+        const navLinks = document.querySelectorAll(
+            "header ul a, .fullscreen-menu a",
+        );
+
+        const showDemoAlert = (e: Event) => {
+            e.preventDefault();
+            demoAlert?.classList.add("active");
+            document.body.style.overflow = "hidden";
+        };
+
+        navLinks.forEach((link) => {
+            link.addEventListener("click", showDemoAlert);
+        });
+
+        closeAlertBtn?.addEventListener("click", () => {
+            demoAlert?.classList.remove("active");
+            if (!menu?.classList.contains("active")) {
+                document.body.style.overflow = "";
+            }
+        });
+
+        // Close alert on click outside modal
+        demoAlert?.addEventListener("click", (e: Event) => {
+            if (e.target === demoAlert) {
+                demoAlert.classList.remove("active");
+                if (!menu?.classList.contains("active")) {
+                    document.body.style.overflow = "";
+                }
+            }
+        });
+
+        // Mobile Menu Logic
+        if (hamburger && menu && closeBtn) {
+            hamburger.addEventListener("click", () => {
+                menu.classList.add("active");
+                document.body.style.overflow = "hidden";
+            });
+
+            closeBtn.addEventListener("click", () => {
+                menu.classList.remove("active");
+                if (!demoAlert?.classList.contains("active")) {
+                    document.body.style.overflow = "";
+                }
+            });
+
+            // Fecha mobile menu ao clicar no demo alert (que já previne o default)
+            navLinks.forEach((link) => {
+                if (link.closest(".fullscreen-menu")) {
+                    link.addEventListener("click", () => {
+                        menu.classList.remove("active");
+                    });
+                }
+            });
+        }
+    </script>
+</header>

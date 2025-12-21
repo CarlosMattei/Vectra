@@ -1,0 +1,186 @@
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 24px;
+    max-width: 1250px;
+    margin-inline: auto;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 100;
+}
+
+header ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    justify-content: center;
+    flex: 1;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+header ul li {
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+header ul li a {
+    text-decoration: none;
+    color: #000;
+    color: white;
+    transition: all 0.3s ease-in-out;
+    white-space: nowrap;
+}
+
+header ul li a:hover {
+    color: #00ff59;
+    transition: all 0.3s ease-in-out;
+}
+
+header .logoContainer img {
+    width: 8rem;
+}
+
+header .logoContainer {
+    flex: 1;
+    align-items: center;
+}
+
+header .buttonContainer {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    margin: 0;
+    justify-content: flex-end;
+}
+
+header .buttonContainer button {
+    padding: 12px 17px;
+    border-radius: 100px;
+    font-size: var(--font-size-xs);
+    border: none;
+    background-color: #00ff59;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-wrap: nowrap;
+}
+
+header .buttonContainer button.hamburguer {
+    background-color: white;
+    border: none;
+    cursor: pointer;
+    display: none;
+}
+
+@media (max-width: 768px) {
+    header ul {
+        display: none;
+    }
+    header .buttonContainer button.hamburguer {
+        display: flex;
+    }
+    header .buttonContainer {
+        gap: 4px;
+    }
+
+    header {
+        padding: 24px 12px;
+    }
+}
+
+/* Fullscreen Menu Styles */
+.fullscreen-menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #000000;
+    z-index: 999;
+    display: flex;
+    flex-direction: column;
+    padding-top: 6rem;
+    justify-content: top;
+    align-items: center;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.4s ease, visibility 0.4s;
+    pointer-events: none;
+}
+
+.fullscreen-menu.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: all;
+}
+
+.fullscreen-menu .close-button {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease, color 0.3s;
+    padding: 8px;
+    display: block; /* Ensure it is visible */
+}
+
+.fullscreen-menu .close-button:hover {
+    transform: rotate(90deg);
+    color: #00ff59;
+}
+
+/* Reset and style the ul inside the fullscreen menu */
+header .fullscreen-menu nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    align-items: center;
+    width: 100%;
+    height: auto;
+}
+
+header .fullscreen-menu nav ul li {
+    display: block; /* Reset from potential flex styles */
+}
+
+header .fullscreen-menu nav ul li a {
+    font-size: 2.5rem;
+    color: white;
+    font-weight: 600;
+    text-decoration: none;
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.4s ease, transform 0.4s ease, color 0.3s;
+    display: block;
+}
+
+header .fullscreen-menu nav ul li a:hover {
+    color: #00ff59;
+}
+
+/* Entry animations for links */
+.fullscreen-menu.active nav ul li a {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.fullscreen-menu.active nav ul li:nth-child(1) a { transition-delay: 0.1s; }
+.fullscreen-menu.active nav ul li:nth-child(2) a { transition-delay: 0.2s; }
+.fullscreen-menu.active nav ul li:nth-child(3) a { transition-delay: 0.3s; }
+.fullscreen-menu.active nav ul li:nth-child(4) a { transition-delay: 0.4s; }
+
+
+

@@ -1,0 +1,32 @@
+---
+
+---
+
+<footer>
+    <div class="footer_logo">
+        <img src="src/assets/logo.png" alt="Vectra Logo" />
+    </div>
+    <nav class="footer_nav">
+        <ul>
+            <li><a href="#" class="demo-link">Planos</a></li>
+            <li><a href="#" class="demo-link">Sobre nós</a></li>
+            <li><a href="#" class="demo-link">Portfólio</a></li>
+            <li><a href="#" class="demo-link">Contato</a></li>
+        </ul>
+    </nav>
+</footer>
+
+<script>
+    const demoLinks = document.querySelectorAll(".demo-link");
+    const demoAlert = document.getElementById("demo-alert");
+
+    demoLinks.forEach((link) => {
+        link.addEventListener("click", (e) => {
+            e.preventDefault();
+            if (demoAlert) {
+                demoAlert.classList.add("active");
+                document.body.style.overflow = "hidden";
+            }
+        });
+    });
+</script>
