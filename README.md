@@ -1,46 +1,78 @@
-# Astro Starter Kit: Basics
+# Vectra Investimentos 🚀
 
-```sh
-npm create astro@latest -- --template basics
-```
+Vectra é uma landing page institucional premium para uma gestora de investimentos, focada em segurança, velocidade e excelência na gestão de patrimônio. O projeto utiliza tecnologias modernas de desenvolvimento web para entregar uma experiência de usuário fluida e visualmente impactante.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## ✨ Demonstração
 
-## 🚀 Project Structure
+A interface conta com:
+- **Design Moderno**: Layout limpo e sofisticado com estética Bento UI.
+- **Animações Fluidas**: Integração com GSAP para transições e efeitos de scroll.
+- **Scroll Suave**: Implementação de Lenis para uma navegação premium.
+- **Responsividade**: Totalmente adaptado para diferentes tamanhos de tela.
 
-Inside of your Astro project, you'll see the following folders and files:
+## 🛠️ Tecnologias
+
+As seguintes ferramentas foram utilizadas na construção do projeto:
+
+- [Astro](https://astro.build/) - Framework web para velocidade e performance.
+- [GSAP](https://greensock.com/gsap/) - Biblioteca profissional para animações de alta performance.
+- [Lenis](https://lenis.darkroom.engineering/) - Biblioteca para scroll suave (smooth scroll).
+- [Vanilla CSS](https://developer.mozilla.org/en-US/docs/Web/CSS) - Estilização personalizada para máximo controle.
+
+## 📁 Estrutura do Projeto
 
 ```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+src/
+├── assets/      # Imagens e ícones
+├── components/  # Componentes Astro (Welcome, etc)
+├── layouts/     # Layouts globais
+├── pages/       # Páginas do projeto (index.astro)
+├── scripts/     # Lógica JavaScript e animações GSAP
+└── styles/      # Arquivos CSS modulares
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+## 🚀 Como executar o projeto
 
-## 🧞 Commands
+### Pré-requisitos
 
-All commands are run from the root of the project, from a terminal:
+Antes de começar, você vai precisar ter instalado em sua máquina o [Node.js](https://nodejs.org/).
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+### Passo a passo
 
-## 👀 Want to learn more?
+1. **Clone o repositório**
+   ```bash
+   git clone https://github.com/seu-usuario/vectra.git
+   ```
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+2. **Acesse a pasta do projeto**
+   ```bash
+   cd Vectra
+   ```
+
+3. **Instale as dependências**
+   ```bash
+   npm install
+   ```
+
+4. **Inicie o servidor de desenvolvimento**
+   ```bash
+   npm run dev
+   ```
+
+O servidor iniciará em `http://localhost:4321`.
+
+## 📈 Funcionalidades Principais
+
+- **Gestão de Portfólio**: Seção detalhando a análise de perfil e alocação estratégica.
+- **Bento Stats**: Exibição dinâmica de métricas de sucesso (retorno anual, patrimônio gerido).
+- **Slider de Serviços**: Navegação interativa pelos serviços oferecidos.
+- **Social Proof**: Marquee de logos de empresas parceiras.
+- **Lead Capture**: Formulário de contato integrado para conversão de novos clientes.
+
+## 📄 Licença
+
+Este projeto é para fins demonstrativos e de portfólio.
+
+---
+
+Desenvolvido com ❤️ por [Seu Nome/Vectra Team]
