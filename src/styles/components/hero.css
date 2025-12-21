@@ -1,6 +1,6 @@
 .Hero {
 	height: 100vh;
-    background-image: url("../../assets/desktop_banner.jpg");
+    background-image: url("/assets/desktop_banner.jpg");
     background-size: cover;
     background-position: center;
     display: flex;
@@ -73,7 +73,7 @@
 
 @media (max-width: 768px) {
     .Hero {
-        background-image: url("../../assets/tablet_banner.jpg");
+        background-image: url("/assets/tablet_banner.jpg");
         justify-content: start;
         padding-top: 84px;
         padding-left: 1rem;
@@ -82,7 +82,7 @@
 
 @media (max-width: 425px) {
     .Hero {
-        background-image: url("../../assets/mobile_banner.jpg");
+        background-image: url("/assets/mobile_banner.jpg");
         align-items: center;
         text-align: center;
         padding-top: 92px;

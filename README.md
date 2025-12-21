@@ -22,8 +22,9 @@ As seguintes ferramentas foram utilizadas na construção do projeto:
 ## 📁 Estrutura do Projeto
 
 ```text
-src/
+public/
 ├── assets/      # Imagens e ícones
+src/
 ├── components/  # Componentes Astro (Welcome, etc)
 ├── layouts/     # Layouts globais
 ├── pages/       # Páginas do projeto (index.astro)
