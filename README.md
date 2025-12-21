@@ -75,4 +75,4 @@ Este projeto é para fins demonstrativos e de portfólio.
 
 ---
 
-Desenvolvido com ❤️ por [Seu Nome/Vectra Team]
+Desenvolvido com ❤️ por Carlos Mattei
